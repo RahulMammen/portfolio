@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rahul Tom Mammen — Software Engineer, Full Stack Developer, Cloud & AI Enthusiast.">
+  <title>Rahul Tom Mammen | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Rahul Tom Mammen home">
+        <span class="brand-mark" aria-hidden="true">RT</span>
+        <span>RAHUL <em>TOM MAMMEN</em></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">01 / ABOUT</a>
+        <a href="#skills">02 / SKILLS</a>
+        <a href="#projects">03 / PROJECTS</a>
+        <a href="#experience">04 / EXPERIENCE</a>
+        <a href="#education">05 / EDUCATION</a>
+        <a href="#contact">06 / CONTACT</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+          <span class="theme-icon">◐</span><span id="themeLabel">LIGHT MODE</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-grid"></div>
+      <div class="hero-meta container">
+        <span>FIELD NOTE / 2026</span>
+        <span>THIRUVANANTHAPURAM · INDIA</span>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> SOFTWARE ENGINEER · FULL STACK · CLOUD & AI</p>
+          <h1 id="heroTitle">BUILDING<br><span>IN LAYERS.</span></h1>
+          <p class="hero-lede">
+            Rahul Tom Mammen is a CSE undergraduate who turns ideas into full-stack,
+            mobile, IoT and AI systems — one layer of engineering at a time.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">EXPLORE THE CORE <span>↘</span></a>
+            <a class="button button-ghost" href="#contact">OPEN CONTACT <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="core-wrap" aria-label="Interactive geological core representing the portfolio">
+          <div class="core-label top-label">SURFACE / 00</div>
+          <div class="core">
+            <span class="core-layer layer-a"></span>
+            <span class="core-layer layer-b"></span>
+            <span class="core-layer layer-c"></span>
+            <span class="core-layer layer-d"></span>
+            <span class="core-layer layer-e"></span>
+            <span class="core-layer layer-f"></span>
+            <span class="core-layer layer-g"></span>
+            <span class="core-layer layer-h"></span>
+            <span class="core-glint"></span>
+          </div>
+          <div class="core-line"></div>
+          <div class="core-label bottom-label">DEPTH / 06</div>
+        </div>
+      </div>
+
+      <div class="hero-bottom container">
+        <span>SCROLL TO EXTRACT</span>
+        <span class="hero-scroll-line"></span>
+        <span>CGPA 9.28 / 10</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="container section-grid">
+        <div class="section-index">01</div>
+        <div class="section-heading">
+          <p class="eyebrow">SURFACE LAYER</p>
+          <h2 id="aboutTitle">A developer<br>with <em>range.</em></h2>
+        </div>
+        <article class="about-copy">
+          <p class="large-copy">
+            I am a Computer Science & Engineering undergraduate at Mar Baselios College
+            of Engineering and Technology, building across the stack — from responsive
+            interfaces and REST APIs to mobile apps, IoT telemetry and computer vision.
+          </p>
+          <p>
+            My work is driven by curiosity and practical delivery. Across academic builds
+            and three internships, I have worked with MERN, Flutter, AWS, Python,
+            computer vision and connected devices. I also bring a creative side to the
+            work through dance, illustration and digital art.
+          </p>
+          <div class="fact-strip">
+            <div><strong>9.28</strong><span>CGPA / 10</span></div>
+            <div><strong>03</strong><span>INTERNSHIPS</span></div>
+            <div><strong>06</strong><span>PROJECT BUILDS</span></div>
+            <div><strong>11070</strong><span>KEAM RANK</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="aside-strip container" aria-label="Portfolio note">
+      <span>FIELD NOTE</span>
+      <p>Good systems are rarely flat. They are built from decisions, constraints, iterations and layers.</p>
+    </aside>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <div class="section-topline">
+          <div>
+            <div class="section-index">02</div>
+            <p class="eyebrow">COMPOSITION / TOOLSET</p>
+            <h2 id="skillsTitle">Technical <em>strata.</em></h2>
+          </div>
+          <p class="section-note">A working stack, arranged by the layers I use to turn an idea into a system.</p>
+        </div>
+        <div class="skill-layers" id="skillLayers" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="projects-header">
+          <div>
+            <div class="section-index">03</div>
+            <p class="eyebrow">CORE SAMPLES / SELECTED WORK</p>
+            <h2 id="projectsTitle">Extract the <em>work.</em></h2>
+          </div>
+          <div class="filter-wrap" aria-label="Filter projects">
+            <button class="filter active" data-filter="all">ALL</button>
+            <button class="filter" data-filter="web">WEB</button>
+            <button class="filter" data-filter="mobile">MOBILE</button>
+            <button class="filter" data-filter="iot">IOT</button>
+            <button class="filter" data-filter="ai">AI / ML</button>
+            <button class="filter" data-filter="ar">AR</button>
+          </div>
+        </div>
+        <div class="project-core" id="projectCore" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experienceTitle">
+      <div class="container">
+        <div class="section-topline">
+          <div>
+            <div class="section-index">04</div>
+            <p class="eyebrow">FIELD EXPERIENCE</p>
+            <h2 id="experienceTitle">Pressure-tested <em>skills.</em></h2>
+          </div>
+        </div>
+        <div class="table-shell">
+          <table>
+            <caption>Internship history</caption>
+            <thead>
+              <tr><th>Organisation</th><th>Role</th><th>Duration</th><th>What I worked on</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ICTAK</td>
+                <td>Full Stack Development Intern</td>
+                <td>Internship</td>
+                <td>Built end-to-end web application skills across MongoDB, Express.js, React.js and Node.js.</td>
+              </tr>
+              <tr>
+                <td>ICTAK</td>
+                <td>Flutter App Development Intern</td>
+                <td>Internship</td>
+                <td>Gained hands-on experience in Dart and cross-platform mobile UI development.</td>
+              </tr>
+              <tr>
+                <td>ICTAK</td>
+                <td>Cybersecurity Intern</td>
+                <td>Internship</td>
+                <td>Covered foundational security concepts, threat analysis and security best practices.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cert-grid">
+          <div>
+            <p class="eyebrow">CERTIFICATIONS</p>
+            <h3>Signals of continued learning.</h3>
+          </div>
+          <ul class="cert-list">
+            <li>Google / Coursera — AI Fundamentals</li>
+            <li>Google / Coursera — AI for Brainstorming and Planning</li>
+            <li>Google / Coursera — AI for Research and Insights</li>
+            <li>IBM Innovation Centre / Q2D PEARL — AI & ML UG Level 3 · 100%</li>
+            <li>Infosys Springboard — Python, Flutter, Java</li>
+            <li>AWS Academy — Generative AI Foundations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education" aria-labelledby="educationTitle">
+      <div class="container">
+        <div class="section-topline">
+          <div>
+            <div class="section-index">05</div>
+            <p class="eyebrow">FOUNDATION LAYER</p>
+            <h2 id="educationTitle">Where the layers <em>started.</em></h2>
+          </div>
+        </div>
+        <div class="table-shell education-table">
+          <table>
+            <caption>Education history</caption>
+            <thead>
+              <tr><th>Institution</th><th>Degree / Qualification</th><th>Duration</th><th>Grade / Result</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mar Baselios College of Engineering and Technology (Autonomous)</td>
+                <td>B.Tech. Computer Science & Engineering</td>
+                <td>2023 – 2027</td>
+                <td>CGPA 9.28 / 10 · KEAM Rank 11070</td>
+              </tr>
+              <tr>
+                <td>St. Thomas Residential School, Thiruvananthapuram</td>
+                <td>12th / 10th · CISCE</td>
+                <td>2021 – 2023</td>
+                <td>12th 93.40% · 10th 94.20%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-bg" aria-hidden="true"></div>
+      <div class="container contact-grid">
+        <div>
+          <div class="section-index">06</div>
+          <p class="eyebrow">OPEN CHANNEL</p>
+          <h2 id="contactTitle">Let's build<br>the next <em>layer.</em></h2>
+          <p class="contact-intro">For internships, software projects, collaboration or a good technical conversation.</p>
+          <div class="contact-links">
+            <a href="mailto:rahul.tom.mammen@gmail.com">rahul.tom.mammen@gmail.com ↗</a>
+            <a href="tel:+918075154909">+91 80751 54909 ↗</a>
+            <a href="https://github.com/RahulMammen" target="_blank" rel="noopener">github.com/RahulMammen ↗</a>
+            <a href="https://linkedin.com/in/rahul-tom-mammen-363094383" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="Rahul_Tom_Mammen_Resume_ATS.pdf" download>Download résumé ↓</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-heading">
+            <span>CONTACT / 06</span>
+            <span id="formStatus" aria-live="polite"></span>
+          </div>
+
+          <label for="name">NAME</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name">
+          <small class="field-error" id="nameError"></small>
+
+          <label for="email">EMAIL</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+          <small class="field-error" id="emailError"></small>
+
+          <label for="message">MESSAGE</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me what you're building..."></textarea>
+          <small class="field-error" id="messageError"></small>
+
+          <button class="button button-primary submit-button" type="submit">SEND SIGNAL <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>RAHUL TOM MAMMEN</span>
+      <span>BUILT WITH HTML · CSS · VANILLA JS</span>
+      <a href="#top">BACK TO SURFACE ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-card">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">×</button>
+      <div class="modal-image-wrap"><img id="modalImage" src="" alt=""></div>
+      <div class="modal-content">
+        <p class="eyebrow" id="modalCategory"></p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div class="modal-tags" id="modalTags"></div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </article>
+  </div>
+
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

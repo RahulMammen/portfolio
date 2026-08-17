@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4b514b"/><stop offset=".55" stop-color="#75624f"/><stop offset="1" stop-color="#31383a"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<rect width="1000" height="700" fill="#111313"/>
+<path d="M-80 120 C 160 40 240 250 470 130 S 760 60 1080 170 L1080 300 C800 210 650 330 430 250 S120 300 -80 240Z" fill="#4b514b" opacity=".72"/>
+<path d="M-60 310 C180 230 300 430 520 300 S780 250 1060 350 L1060 450 C760 390 620 520 400 400 S140 410 -60 390Z" fill="#75624f" opacity=".88"/>
+<path d="M-80 510 C170 430 310 600 540 470 S820 450 1080 540 L1080 760 L-80 760Z" fill="#31383a" opacity=".92"/>
+<circle cx="760" cy="190" r="130" fill="#c78c65" opacity=".18" filter="url(#blur)"/>
+<g fill="none" stroke="#fff" opacity=".18">
+  <path d="M60 90L930 90M100 150L880 150M90 580L920 580M140 640L820 640"/>
+</g>
+<text x="70" y="590" fill="#fff" opacity=".82" font-family="Arial" font-size="18" letter-spacing="5">CORE SAMPLE 05 / DASHBOARD</text>
+<text x="70" y="635" fill="#fff" font-family="Georgia" font-size="52">ACTIVITY TRACKER</text>
+</svg>

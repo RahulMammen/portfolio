@@ -152,3 +152,5 @@ https://github.com/RahulMammen/portfolio
 ---
 
 Built with **HTML, CSS & JavaScript**.
+
+Last updated: August 2026
